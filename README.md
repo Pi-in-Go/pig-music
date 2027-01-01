@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Pi-in-Go/pig-music/main/assets/card.webp" alt="pig-music — PiG Piglet" width="100%">
+</p>
+
 # pig-music
 
 [![CI](https://github.com/Pi-in-Go/pig-music/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Pi-in-Go/pig-music/actions/workflows/ci.yml)

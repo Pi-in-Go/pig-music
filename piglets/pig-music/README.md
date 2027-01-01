@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Pi-in-Go/pig-music/main/assets/card.webp" alt="pig-music — PiG Piglet" width="100%">
+</p>
+
 # pig-music
 
 PiG with one extension: the [pig-music](https://github.com/Pi-in-Go/pigpen/tree/main/components/pig-music/README.md) player (Michael Kinsy, MIT), all Go.
